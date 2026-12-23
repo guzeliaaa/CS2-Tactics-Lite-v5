@@ -1,0 +1,65 @@
+{
+  "total": 417,
+  "before": 356,
+  "added": 61,
+  "instant": 63,
+  "playbook": 98,
+  "byType": {
+    "Smoke": 172,
+    "Flash": 64,
+    "Molotov": 73,
+    "HE": 45,
+    "Instant": 63
+  },
+  "newByType": {
+    "Smoke": 98,
+    "Flash": 26,
+    "Molotov": 36,
+    "HE": 0,
+    "Instant": 63
+  },
+  "byMap": [
+    {
+      "id": "mirage",
+      "total": 68,
+      "instant": 10,
+      "plans": 14
+    },
+    {
+      "id": "dust2",
+      "total": 65,
+      "instant": 12,
+      "plans": 14
+    },
+    {
+      "id": "inferno",
+      "total": 58,
+      "instant": 6,
+      "plans": 14
+    },
+    {
+      "id": "nuke",
+      "total": 50,
+      "instant": 0,
+      "plans": 14
+    },
+    {
+      "id": "ancient",
+      "total": 69,
+      "instant": 15,
+      "plans": 14
+    },
+    {
+      "id": "anubis",
+      "total": 66,
+      "instant": 15,
+      "plans": 14
+    },
+    {
+      "id": "cache",
+      "total": 41,
+      "instant": 5,
+      "plans": 14
+    }
+  ]
+}

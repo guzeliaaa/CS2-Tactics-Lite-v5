@@ -1,0 +1,911 @@
+[
+  {
+    "id": "annotation-mirage-apts",
+    "map": "mirage",
+    "type": "Smoke",
+    "side": "CT",
+    "zone": "B",
+    "to": "Apts",
+    "keys": [
+      "Left Click"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/mirage/#mirage-apts",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Легко",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      15.9,
+      35.72
+    ],
+    "land": [
+      28.95,
+      18.14
+    ],
+    "stand": "Упритесь в угол, обозначенный на схеме.",
+    "aim": "Угол металлического кронштейна.",
+    "from": "B Site"
+  },
+  {
+    "id": "annotation-mirage-ct",
+    "map": "mirage",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "A",
+    "to": "CT",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/mirage/#mirage-ct",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      84.65,
+      52.78
+    ],
+    "land": [
+      45.88,
+      81.42
+    ],
+    "stand": "У первой стены в углу.",
+    "aim": "Середина деревянной балки.",
+    "from": "T Ramp"
+  },
+  {
+    "id": "annotation-mirage-connector",
+    "map": "mirage",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "Mid",
+    "to": "Connector",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/mirage/#mirage-connector",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      90.88,
+      32.75
+    ],
+    "land": [
+      50.96,
+      50.97
+    ],
+    "stand": "В угол у мусорного контейнера.",
+    "aim": "Угол первой ступени внутреннего орнамента ковра.",
+    "from": "T Spawn"
+  },
+  {
+    "id": "annotation-dust-ii-a-cross",
+    "map": "dust2",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "A",
+    "to": "A Cross",
+    "keys": [
+      "Left Click"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/dust-ii/#dust-ii-a-cross",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Легко",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      74.99,
+      48.12
+    ],
+    "land": [
+      79.31,
+      23.56
+    ],
+    "stand": "У конца синего мусорного контейнера.",
+    "aim": "Немного правее верхнего здания.",
+    "from": "Blue"
+  },
+  {
+    "id": "annotation-dust-ii-b-doors",
+    "map": "dust2",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "B",
+    "to": "B Doors",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/dust-ii/#dust-ii-b-doors",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      21.48,
+      74.29
+    ],
+    "land": [
+      28.14,
+      21.3
+    ],
+    "stand": "В угол возле мусора.",
+    "aim": "Угол здания.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-dust-ii-b-tunnel",
+    "map": "dust2",
+    "type": "Smoke",
+    "side": "CT",
+    "zone": "B",
+    "to": "B Tunnel",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/dust-ii/#dust-ii-b-tunnel",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      30.05,
+      12.14
+    ],
+    "land": [
+      10.56,
+      39.32
+    ],
+    "stand": "В угол, обозначенный в официальной аннотации.",
+    "aim": "Деревянная поперечная балка.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-inferno-a-site-moto",
+    "map": "inferno",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "A",
+    "to": "A Site Moto",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/inferno/#inferno-a-site-moto",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      48.15,
+      67.66
+    ],
+    "land": [
+      87.11,
+      60.28
+    ],
+    "stand": "У стены на уровне столба.",
+    "aim": "Лампочка.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-inferno-banana",
+    "map": "inferno",
+    "type": "Smoke",
+    "side": "CT",
+    "zone": "B",
+    "to": "Banana",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/inferno/#inferno-banana",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      82.17,
+      38.96
+    ],
+    "land": [
+      49.04,
+      41.7
+    ],
+    "stand": "В углу перед стулом.",
+    "aim": "Нижний левый угол деревянной рамы окна.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-inferno-coffins",
+    "map": "inferno",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "B",
+    "to": "Coffins",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/inferno/#inferno-coffins",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      48.95,
+      43.97
+    ],
+    "land": [
+      52.47,
+      14.81
+    ],
+    "stand": "В угол по аннотации.",
+    "aim": "Нижняя кромка над углом мешка с песком.",
+    "from": "Banana"
+  },
+  {
+    "id": "annotation-nuke-garage-smoke",
+    "map": "nuke",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "Mid",
+    "to": "Garage",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/nuke/#nuke-garage-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      35.39,
+      56.22
+    ],
+    "land": [
+      67.29,
+      67.21
+    ],
+    "stand": "Вплотную к середине столба.",
+    "aim": "Середина тени кронштейна.",
+    "from": "Outside"
+  },
+  {
+    "id": "annotation-nuke-far-garage-smoke",
+    "map": "nuke",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "Mid",
+    "to": "Far Garage",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/nuke/#nuke-far-garage-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      29.31,
+      54.92
+    ],
+    "land": [
+      64.0,
+      68.94
+    ],
+    "stand": "В точку броска по радару; точной инструкции стойки нет.",
+    "aim": "Угол перил.",
+    "from": "Outside"
+  },
+  {
+    "id": "annotation-nuke-outside-smoke-wall",
+    "map": "nuke",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "Mid",
+    "to": "Outside Wall",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/nuke/#nuke-outside-smoke-wall",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      29.31,
+      54.92
+    ],
+    "land": [
+      61.27,
+      66.37
+    ],
+    "stand": "Прижмитесь к тёмному шву стены.",
+    "aim": "Правый край лампы.",
+    "from": "Outside"
+  },
+  {
+    "id": "annotation-ancient-ct-smoke",
+    "map": "ancient",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "A",
+    "to": "CT",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/ancient/#ancient-ct-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      15.8,
+      61.88
+    ],
+    "land": [
+      35.52,
+      20.61
+    ],
+    "stand": "Упритесь в угол по официальной аннотации.",
+    "aim": "Верхний левый угол тёмного квадрата.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-ancient-donut-smoke",
+    "map": "ancient",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "A",
+    "to": "Donut",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/ancient/#ancient-donut-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      19.91,
+      59.1
+    ],
+    "land": [
+      32.56,
+      35.38
+    ],
+    "stand": "Встаньте по центру ромбов.",
+    "aim": "Правая середина ромба.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-ancient-ramp-smoke",
+    "map": "ancient",
+    "type": "Smoke",
+    "side": "CT",
+    "zone": "B",
+    "to": "Ramp",
+    "keys": [
+      "Left Click"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/ancient/#ancient-ramp-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Легко",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      68.93,
+      26.99
+    ],
+    "land": [
+      83.09,
+      52.2
+    ],
+    "stand": "Вровень с краем угла.",
+    "aim": "Верхушка ветки.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-anubis-a-main",
+    "map": "anubis",
+    "type": "Smoke",
+    "side": "CT",
+    "zone": "A",
+    "to": "A Main",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/anubis/#anubis-a-main",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      35.65,
+      21.9
+    ],
+    "land": [
+      40.49,
+      29.96
+    ],
+    "stand": "Встаньте в угол по схеме.",
+    "aim": "Верх крыши на линии каменного квадрата.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-anubis-heaven",
+    "map": "anubis",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "A",
+    "to": "Heaven",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/anubis/#anubis-heaven",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      73.82,
+      50.85
+    ],
+    "land": [
+      71.38,
+      19.86
+    ],
+    "stand": "Встаньте в угол по схеме.",
+    "aim": "Середина края ящика.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-anubis-left-b-site",
+    "map": "anubis",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "B",
+    "to": "Left B Site",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/anubis/#anubis-left-b-site",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      34.75,
+      87.77
+    ],
+    "land": [
+      29.21,
+      47.53
+    ],
+    "stand": "Встаньте в угол по схеме.",
+    "aim": "Верх лиан.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-cache-a-main-smoke",
+    "map": "cache",
+    "type": "Smoke",
+    "side": "CT",
+    "zone": "A",
+    "to": "A Main",
+    "keys": [
+      "Left Click"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/cache/#cache-a-main-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Легко",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      19.25,
+      38.3
+    ],
+    "land": [
+      45.82,
+      27.41
+    ],
+    "stand": "Прижмитесь к грузовику.",
+    "aim": "Середина окон.",
+    "from": "Truck"
+  },
+  {
+    "id": "annotation-cache-b-main-smoke",
+    "map": "cache",
+    "type": "Smoke",
+    "side": "CT",
+    "zone": "B",
+    "to": "B Main",
+    "keys": [
+      "Left Click"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/cache/#cache-b-main-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Легко",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      30.42,
+      70.48
+    ],
+    "land": [
+      43.25,
+      72.63
+    ],
+    "stand": "Встаньте у середины панели.",
+    "aim": "Середина колонны.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-cache-connector-smoke",
+    "map": "cache",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "Mid",
+    "to": "Connector",
+    "keys": [
+      "Left Click",
+      "Space"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/cache/#cache-connector-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      67.37,
+      42.9
+    ],
+    "land": [
+      28.27,
+      57.34
+    ],
+    "stand": "Прижмитесь к углу, указанному на схеме.",
+    "aim": "Тёмное пятно.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-cache-cross-smoke",
+    "map": "cache",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "A",
+    "to": "Cross",
+    "keys": [
+      "Left Click"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/cache/#cache-cross-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Легко",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      58.88,
+      29.51
+    ],
+    "land": [
+      33.27,
+      33.52
+    ],
+    "stand": "Встаньте в угол по схеме.",
+    "aim": "Место пересечения угла и третьего столба.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-cache-heaven-smoke",
+    "map": "cache",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "B",
+    "to": "Heaven",
+    "keys": [
+      "Left Click"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/cache/#cache-heaven-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Легко",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      45.81,
+      83.45
+    ],
+    "land": [
+      30.02,
+      70.44
+    ],
+    "stand": "Прижмитесь к углу по схеме.",
+    "aim": "Слева от маленького белого пятна.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-cache-tree-smoke",
+    "map": "cache",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "B",
+    "to": "Tree",
+    "keys": [
+      "Left Click"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/cache/#cache-tree-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Легко",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      47.78,
+      83.45
+    ],
+    "land": [
+      23.72,
+      73.2
+    ],
+    "stand": "Прижмитесь к центру левой стойки.",
+    "aim": "Пересечение вертикальной и горизонтальной линий.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "annotation-cache-white-box-smoke",
+    "map": "cache",
+    "type": "Smoke",
+    "side": "T",
+    "zone": "Mid",
+    "to": "White Box",
+    "keys": [
+      "Left Click"
+    ],
+    "command": "",
+    "source": "https://cs2.gs/maps/cache/#cache-white-box-smoke",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Перекрыть обзор",
+    "difficulty": "Легко",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Официальная аннотация через cs2.gs; без локальной проверки",
+    "notes": "Источник содержит точки броска и падения. Сторона и зона определены по расположению на карте; ориентир прицела сверяйте в режиме тренировки.",
+    "official": true,
+    "start": [
+      66.34,
+      54.01
+    ],
+    "land": [
+      41.89,
+      52.03
+    ],
+    "stand": "Прижмитесь к середине белой колонны.",
+    "aim": "Правее балки.",
+    "from": "Позиция по радару"
+  },
+  {
+    "id": "ancient-he-b",
+    "map": "ancient",
+    "type": "HE",
+    "side": "T",
+    "zone": "B",
+    "to": "B Site",
+    "keys": [
+      "Сверить бросок"
+    ],
+    "command": "setpos 817.00 -859.50 71.30; setang 4.92 95.32 0",
+    "source": "https://cs2police.com/lineups/ancient/nade-b-site-f06dd3eb",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Нанести урон",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Источник проверен; в игре не тестировалась",
+    "notes": "Автор не указал способ броска и не отметил jumpthrow. Сторона предполагается по расположению. Данные Rene Rebsdorf, снимок f6b2b17 от 09.12.2026 (MIT).",
+    "from": "Позиция по записи",
+    "start": [
+      73.6328125,
+      59.05273437500001
+    ],
+    "land": [
+      71.603515625,
+      37.275390625
+    ],
+    "stand": "Установите координаты записи командой в локальной тренировке.",
+    "aim": "Не задевайте балки и не бросайте слишком низко. Используйте записанный угол прицела.",
+    "sourceKind": "CS2Police / CS2-annotations"
+  },
+  {
+    "id": "anubis-he-doors",
+    "map": "anubis",
+    "type": "HE",
+    "side": "T",
+    "zone": "Mid",
+    "to": "Double Doors",
+    "keys": [
+      "W",
+      "Space",
+      "Отпустить бросок"
+    ],
+    "command": "setpos 1004.60 -421.20 -24.00; setang 3.71 122.47 0",
+    "source": "https://cs2police.com/lineups/anubis/nade-double-doors-90672e0a",
+    "sourceImage": null,
+    "image": null,
+    "purpose": "Нанести урон",
+    "difficulty": "Средне",
+    "pro": false,
+    "checked": "19.12.2026",
+    "status": "Источник проверен; в игре не тестировалась",
+    "notes": "Конкретная кнопка силы броска не указана. Сторона предполагается по расположению. Данные Rene Rebsdorf, снимок f6b2b17 от 09.12.2026 (MIT).",
+    "from": "Позиция по записи",
+    "start": [
+      71.10198156130268,
+      70.14038553639847
+    ],
+    "land": [
+      56.015774664750964,
+      52.943905651341
+    ],
+    "stand": "Установите положение и угол прицела с помощью команды.",
+    "aim": "Бегите с зафиксированным прицелом, прыгните и отпустите бросок при достижении лестницы.",
+    "sourceKind": "CS2Police / CS2-annotations"
+  }
+]

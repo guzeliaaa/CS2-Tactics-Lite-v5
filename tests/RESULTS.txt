@@ -1,0 +1,4 @@
+v4 • 21.12.2026
+PASS: 2982 assertions; 126 scenario combinations; Node VM DOM stub (not real browser).
+160 new images: 1080 x 1080 each, no identical new image files, all seven maps reviewed as contact sheets.
+Game-client throw validation: not performed. Browser GUI validation: not performed.
